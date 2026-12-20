@@ -1,0 +1,11 @@
+export const fakeGithubToken = `ghp_${"a".repeat(36)}`;
+export const fakeOpenaiProjectKey = `sk-${"proj"}-${"abcdefghijklmnopqrstuvwxyz1234"}`;
+export const fakeOpenaiKey = `sk-${"abcdefghijklmnopqrstuvwxyz123456"}`;
+export const fakeSlackWebhook = `https://${"hooks.slack.com"}/${"services"}/T00000000/B00000000/${"X".repeat(24)}`;
+export const fakeStripeWebhook = `whsec_${"abcdefghijklmnopqrstuvwxyz123456"}`;
+export const fakeAwsAccessKey = `${"AKIA"}${"IOSFODNN7EXAMPLE"}`;
+export const fakeAwsSecretKey = `${"wJalrXUtnFEMI"}/${"K7MDENG"}/${"bPxRfiCYEXAMPLEKEY"}`;
+export const fakeSlackAppToken = `xapp-${"1"}-${"A0B1C2D3E4"}-${"1234567890"}-${"abcdefghijklmnopqrstuvwxyz"}`;
+export const fakeTelegramToken = `${"123456789"}:${"AAHdqTcvCH1vGWJxfSeofSAs0K5PALDsawX"}`;
+export const fakeOpensshKey = `-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\n-----END OPENSSH PRIVATE KEY-----`;
+export const fakeStripeTestKey = `sk_${"test"}_${"51ExampleKeyValue123456"}`;

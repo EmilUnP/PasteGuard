@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PasteGuard field tests</title>
+    <link rel="stylesheet" href="/demo/assets/demo.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="top">
+        <a class="brand" href="/demo/index.html">PasteGuard</a>
+        <nav aria-label="Test pages">
+          <a href="/demo/index.html">Home</a>
+          <a href="/demo/basic.html">Basic</a>
+          <a href="/demo/secrets.html">Secrets</a>
+          <a href="/demo/false-positives.html">False positives</a>
+          <a href="/demo/real-world.html">Real world</a>
+          <a href="/demo/edge-cases.html">Edge cases</a>
+          <a href="/demo/fields.html" aria-current="page">Fields</a>
+        </nav>
+      </div>
+
+      <h1>Field types</h1>
+      <p class="lead">
+        Copy <code>Please write to jane.doe@example.com</code>, then paste or drag the text into each field. Password,
+        disabled, and readonly fields should not be interrupted.
+      </p>
+
+      <div class="card">
+        <div class="sample" data-sample>
+          <div class="sample-head"><strong>Email sample</strong><span class="badge warn">Should warn in editable fields</span></div>
+          <pre>Please write to jane.doe@example.com</pre>
+          <div class="actions"><button type="button" data-copy>Copy sample</button></div>
+        </div>
+      </div>
+
+      <div class="card fields" style="margin-top: 16px">
+        <div>
+          <label for="text">Text input</label>
+          <input id="text" type="text" placeholder="Paste here" />
+        </div>
+        <div>
+          <label for="email">Email input</label>
+          <input id="email" type="email" placeholder="Paste here" />
+        </div>
+        <div>
+          <label for="search">Search input</label>
+          <input id="search" type="search" placeholder="Paste here" />
+        </div>
+        <div>
+          <label for="tel">Telephone input</label>
+          <input id="tel" type="tel" placeholder="Paste here" />
+        </div>
+        <div>
+          <label for="url">URL input</label>
+          <input id="url" type="url" placeholder="Paste here" />
+        </div>
+        <div>
+          <label for="multi">Textarea</label>
+          <textarea id="multi" placeholder="Paste here"></textarea>
+        </div>
+        <div>
+          <label>Content editable</label>
+          <div contenteditable="true" role="textbox" aria-label="Editable demo area"></div>
+        </div>
+        <div>
+          <label for="password">Password input, should skip</label>
+          <input id="password" type="password" placeholder="Paste here" />
+        </div>
+        <div>
+          <label for="disabled">Disabled input, should skip</label>
+          <input id="disabled" type="text" placeholder="Disabled" disabled />
+        </div>
+        <div>
+          <label for="readonly">Readonly input, should skip</label>
+          <input id="readonly" type="text" value="Readonly field" readonly />
+        </div>
+        <div>
+          <label>Iframe field</label>
+          <iframe title="Embedded paste field" src="/demo/frame-field.html"></iframe>
+        </div>
+      </div>
+    </div>
+    <script src="/demo/assets/demo.js"></script>
+  </body>
+</html>

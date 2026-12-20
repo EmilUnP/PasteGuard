@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PasteGuard false-positive tests</title>
+    <link rel="stylesheet" href="/demo/assets/demo.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="top">
+        <a class="brand" href="/demo/index.html">PasteGuard</a>
+        <nav aria-label="Test pages">
+          <a href="/demo/index.html">Home</a>
+          <a href="/demo/basic.html">Basic</a>
+          <a href="/demo/secrets.html">Secrets</a>
+          <a href="/demo/false-positives.html" aria-current="page">False positives</a>
+          <a href="/demo/real-world.html">Real world</a>
+          <a href="/demo/edge-cases.html">Edge cases</a>
+          <a href="/demo/fields.html">Fields</a>
+        </nav>
+      </div>
+
+      <h1>False-positive samples</h1>
+      <p class="lead">These look a bit like secrets, but they should paste through with no warning.</p>
+
+      <div class="card">
+        <div class="sample" data-sample>
+          <div class="sample-head"><strong>Version number</strong><span class="badge ok">Should stay quiet</span></div>
+          <pre>Upgrade to version 1.2.3.4 today</pre>
+          <div class="actions"><button type="button" data-copy>Copy sample</button></div>
+        </div>
+        <div class="sample" data-sample>
+          <div class="sample-head"><strong>IMEI</strong><span class="badge ok">Should stay quiet</span></div>
+          <pre>IMEI 490154203237518</pre>
+          <div class="actions"><button type="button" data-copy>Copy sample</button></div>
+        </div>
+        <div class="sample" data-sample>
+          <div class="sample-head"><strong>Clock time</strong><span class="badge ok">Should stay quiet</span></div>
+          <pre>Standup is at 12:30:45</pre>
+          <div class="actions"><button type="button" data-copy>Copy sample</button></div>
+        </div>
+        <div class="sample" data-sample>
+          <div class="sample-head"><strong>MAC address</strong><span class="badge ok">Should stay quiet</span></div>
+          <pre>Adapter 00:1A:2B:3C:4D:5E</pre>
+          <div class="actions"><button type="button" data-copy>Copy sample</button></div>
+        </div>
+        <div class="sample" data-sample>
+          <div class="sample-head"><strong>ISBN</strong><span class="badge ok">Should stay quiet</span></div>
+          <pre>ISBN 978-3-16-148410-0</pre>
+          <div class="actions"><button type="button" data-copy>Copy sample</button></div>
+        </div>
+        <div class="sample" data-sample>
+          <div class="sample-head"><strong>Password placeholder</strong><span class="badge ok">Should stay quiet</span></div>
+          <pre>password: your_password</pre>
+          <div class="actions"><button type="button" data-copy>Copy sample</button></div>
+        </div>
+        <div class="sample" data-sample>
+          <div class="sample-head"><strong>Unlabeled digits</strong><span class="badge ok">Should stay quiet</span></div>
+          <pre>Reference 4155550134 is internal</pre>
+          <div class="actions"><button type="button" data-copy>Copy sample</button></div>
+        </div>
+        <div class="sample" data-sample>
+          <div class="sample-head"><strong>UUID</strong><span class="badge ok">Should stay quiet</span></div>
+          <pre>id 550e8400-e29b-41d4-a716-446655440000</pre>
+          <div class="actions"><button type="button" data-copy>Copy sample</button></div>
+        </div>
+        <div class="sample" data-sample>
+          <div class="sample-head"><strong>Long ordinary string</strong><span class="badge ok">Should stay quiet</span></div>
+          <pre>abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789</pre>
+          <div class="actions"><button type="button" data-copy>Copy sample</button></div>
+        </div>
+        <div class="sample" data-sample>
+          <div class="sample-head"><strong>Password prose</strong><span class="badge ok">Should stay quiet</span></div>
+          <pre>The password is required before you continue.</pre>
+          <div class="actions"><button type="button" data-copy>Copy sample</button></div>
+        </div>
+        <div class="sample" data-sample>
+          <div class="sample-head"><strong>Invalid seed phrase</strong><span class="badge ok">Should stay quiet</span></div>
+          <pre>abandon ability able about above absent absorb abstract absurd abuse access accident</pre>
+          <div class="actions"><button type="button" data-copy>Copy sample</button></div>
+        </div>
+        <div class="sample" data-sample>
+          <div class="sample-head"><strong>Invalid IBAN</strong><span class="badge ok">Should stay quiet</span></div>
+          <pre>IBAN DE00 3704 0044 0532 0130 00</pre>
+          <div class="actions"><button type="button" data-copy>Copy sample</button></div>
+        </div>
+        <div class="sample" data-sample>
+          <div class="sample-head"><strong>Timestamp and docs URL</strong><span class="badge ok">Should stay quiet</span></div>
+          <pre>2024-12-19T12:30:45Z See https://example.com/docs/v1.2.3 for details</pre>
+          <div class="actions"><button type="button" data-copy>Copy sample</button></div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top: 16px">
+        <label for="multi">Paste target</label>
+        <textarea id="multi" placeholder="Paste a quiet sample here"></textarea>
+      </div>
+    </div>
+    <script src="/demo/assets/demo.js"></script>
+  </body>
+</html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PasteGuard test pages</title>
+    <link rel="stylesheet" href="/demo/assets/demo.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="top">
+        <a class="brand" href="/demo/index.html">PasteGuard</a>
+        <nav aria-label="Test pages">
+          <a href="/demo/index.html" aria-current="page">Home</a>
+          <a href="/demo/basic.html">Basic</a>
+          <a href="/demo/secrets.html">Secrets</a>
+          <a href="/demo/false-positives.html">False positives</a>
+          <a href="/demo/real-world.html">Real world</a>
+          <a href="/demo/edge-cases.html">Edge cases</a>
+          <a href="/demo/fields.html">Fields</a>
+        </nav>
+      </div>
+
+      <h1>Check before you paste</h1>
+      <p class="lead">
+        These pages use fake values only. Load the unpacked extension from <code>dist</code>, serve
+        this folder over HTTP, then copy a sample and paste it into a field.
+      </p>
+
+      <div class="hub">
+        <a href="/demo/basic.html">
+          <h2>Basic</h2>
+          <p>Everyday emails, phones, cards, and mixed pastes.</p>
+        </a>
+        <a href="/demo/secrets.html">
+          <h2>Secrets</h2>
+          <p>Harder keys, tokens, private keys, JSON passwords, IBANs, and cloud credentials.</p>
+        </a>
+        <a href="/demo/false-positives.html">
+          <h2>False positives</h2>
+          <p>Look-alike text that should paste through with no warning.</p>
+        </a>
+        <a href="/demo/real-world.html">
+          <h2>Real world</h2>
+          <p>Env files, logs, support emails, and config dumps.</p>
+        </a>
+        <a href="/demo/edge-cases.html">
+          <h2>Edge cases</h2>
+          <p>Punctuation, multiline blocks, long pastes, and buried secrets.</p>
+        </a>
+        <a href="/demo/fields.html">
+          <h2>Fields</h2>
+          <p>Inputs, textareas, contenteditable areas, iframes, and skipped fields.</p>
+        </a>
+      </div>
+
+      <div class="card" style="margin-top: 18px">
+        <h2>How to run</h2>
+        <p class="note">
+          From the project root: <code>npx serve .</code><br />
+          Then open <code>http://localhost:3000/demo/</code> or the port printed by the server.
+        </p>
+      </div>
+    </div>
+  </body>
+</html>

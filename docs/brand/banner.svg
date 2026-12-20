@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" role="img" aria-label="PasteGuard — check before you paste">
+  <rect width="1280" height="360" fill="#102033"/>
+  <circle cx="1120" cy="40" r="180" fill="#1B7F6A" opacity="0.18"/>
+  <circle cx="80" cy="320" r="140" fill="#F6F4EF" opacity="0.06"/>
+  <g transform="translate(72 86)">
+    <rect width="188" height="188" rx="42" fill="#173049"/>
+    <path d="M46 34h66.5L148 69.5V154H46V34Z" fill="#F6F4EF"/>
+    <path d="M112.5 34v35.5H148" fill="#D7EFE8"/>
+    <rect x="62" y="82" width="54" height="8" rx="4" fill="#1B7F6A"/>
+    <rect x="62" y="100" width="38" height="8" rx="4" fill="#9BB8B0"/>
+    <path d="M126.5 98.2c9.2 4.1 17.2 4.8 20.8 5v16.6c0 12.2-7.8 20.8-20.8 25.6-13-4.8-20.8-13.4-20.8-25.6V103.2c3.6-.2 11.6-.9 20.8-5Z" fill="#1B7F6A"/>
+    <path d="M117.6 119.2 124.2 125.8 137.4 112.4" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="300" y="158" fill="#F6F4EF" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="64" font-weight="700">PasteGuard</text>
+  <text x="300" y="214" fill="#D7EFE8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="28">Check before you paste. Your text stays on this device.</text>
+  <text x="300" y="262" fill="#9BB8B0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="20">Local Chrome extension · No account · No clipboard storage</text>
+</svg>

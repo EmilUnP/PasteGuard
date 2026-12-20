@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PasteGuard edge-case tests</title>
+    <link rel="stylesheet" href="/demo/assets/demo.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="top">
+        <a class="brand" href="/demo/index.html">PasteGuard</a>
+        <nav aria-label="Test pages">
+          <a href="/demo/index.html">Home</a>
+          <a href="/demo/basic.html">Basic</a>
+          <a href="/demo/secrets.html">Secrets</a>
+          <a href="/demo/false-positives.html">False positives</a>
+          <a href="/demo/real-world.html">Real world</a>
+          <a href="/demo/edge-cases.html" aria-current="page">Edge cases</a>
+          <a href="/demo/fields.html">Fields</a>
+        </nav>
+      </div>
+
+      <h1>Edge cases</h1>
+      <p class="lead">Harder formatting, buried values, and longer pastes.</p>
+
+      <div class="card">
+        <div class="sample" data-sample>
+          <div class="sample-head"><strong>Punctuation around values</strong><span class="badge warn">Should warn</span></div>
+          <pre>Contact &lt;jane.doe@example.com&gt;, then call +1 (415) 555-0134.</pre>
+          <div class="actions"><button type="button" data-copy>Copy sample</button></div>
+        </div>
+        <div class="sample" data-sample>
+          <div class="sample-head"><strong>Plus-address and subdomain</strong><span class="badge warn">Should warn</span></div>
+          <pre>Please write to Jane.Doe+ops@sub.example.co.uk.</pre>
+          <div class="actions"><button type="button" data-copy>Copy sample</button></div>
+        </div>
+        <div class="sample" data-sample>
+          <div class="sample-head"><strong>mailto link</strong><span class="badge warn">Should warn</span></div>
+          <pre>mailto:jane.doe@example.com?subject=Hello</pre>
+          <div class="actions"><button type="button" data-copy>Copy sample</button></div>
+        </div>
+        <div class="sample" data-sample>
+          <div class="sample-head"><strong>Amex grouping</strong><span class="badge warn">Should warn</span></div>
+          <pre>Use 3782 822463 10005 for the Amex test payment</pre>
+          <div class="actions"><button type="button" data-copy>Copy sample</button></div>
+        </div>
+        <div class="sample" data-sample>
+          <div class="sample-head"><strong>Hyphenated card</strong><span class="badge warn">Should warn</span></div>
+          <pre>Card 4111-1111-1111-1111</pre>
+          <div class="actions"><button type="button" data-copy>Copy sample</button></div>
+        </div>
+        <div class="sample" data-sample>
+          <div class="sample-head"><strong>IPv6 forms</strong><span class="badge warn">Should warn</span></div>
+          <pre>Primary 2001:db8::1
+Link-local fe80::1ff:fe23:4567:890a
+Mapped ::ffff:192.0.2.10</pre>
+          <div class="actions"><button type="button" data-copy>Copy sample</button></div>
+        </div>
+        <div class="sample" data-sample>
+          <div class="sample-head"><strong>Secret buried in a long note</strong><span class="badge warn">Should warn</span></div>
+          <pre>Notes from the review meeting. We discussed the roadmap, hiring, and the office move. Nothing else is urgent. Temporary admin password: hunter2-secret. Please rotate it after the demo.</pre>
+          <div class="actions"><button type="button" data-copy>Copy sample</button></div>
+        </div>
+        <div class="sample" data-sample>
+          <div class="sample-head"><strong>Long safe paste</strong><span class="badge ok">Should stay quiet</span></div>
+          <pre>The quarterly planning notes are ready for review. Please read the agenda, add comments, and bring questions to Friday's meeting. No credentials are included in this message.</pre>
+          <div class="actions"><button type="button" data-copy>Copy sample</button></div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top: 16px">
+        <label for="multi">Paste target</label>
+        <textarea id="multi" placeholder="Paste an edge-case sample here"></textarea>
+      </div>
+    </div>
+    <script src="/demo/assets/demo.js"></script>
+  </body>
+</html>
