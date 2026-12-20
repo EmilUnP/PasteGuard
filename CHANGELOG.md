@@ -7,6 +7,7 @@
 - Published the privacy policy at [PRIVACY.md](https://github.com/EmilUnP/PasteGuard/blob/main/PRIVACY.md).
 - Added install steps for a GitHub Release zip, so a build from source is no longer the only path.
 - Added a tag workflow that tests, builds, and attaches `pasteguard-<version>.zip` to the GitHub Release.
+- Published [v0.7.1](https://github.com/EmilUnP/PasteGuard/releases/tag/v0.7.1) with `pasteguard-0.7.1.zip`.
 
 ## 0.7.0
 

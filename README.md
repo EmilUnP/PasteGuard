@@ -43,7 +43,7 @@ Read the [privacy policy](./PRIVACY.md). Public URL: [PRIVACY.md](https://github
 
 Until a store listing exists, install the unpacked build. Chrome still requires Developer mode for this path.
 
-If a [GitHub Release](https://github.com/EmilUnP/PasteGuard/releases) zip is published, download it, unzip it, and load the folder that contains `manifest.json`. Full steps are in [INSTALL.md](./docs/INSTALL.md).
+Download `pasteguard-0.7.1.zip` from the [GitHub Release](https://github.com/EmilUnP/PasteGuard/releases/tag/v0.7.1), unzip it, and load the folder that contains `manifest.json`. Full steps are in [INSTALL.md](./docs/INSTALL.md).
 
 To build from source:
 

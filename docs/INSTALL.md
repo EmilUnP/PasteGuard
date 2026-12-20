@@ -7,14 +7,12 @@ PasteGuard is not on the Chrome Web Store yet. Chrome still requires Developer m
 Use this path if you only want to try the extension.
 
 1. Open [GitHub Releases](https://github.com/EmilUnP/PasteGuard/releases).
-2. Download `pasteguard-<version>.zip` from the latest release.
+2. Download `pasteguard-0.7.1.zip` from the [v0.7.1 release](https://github.com/EmilUnP/PasteGuard/releases/tag/v0.7.1).
 3. Unzip it to a folder you will keep. The folder must contain `manifest.json`.
 4. Open `chrome://extensions`.
 5. Enable **Developer mode**.
 6. Click **Load unpacked**.
 7. Select the unzipped folder.
-
-If no release zip is published yet, build from source instead.
 
 ## Build from source
 

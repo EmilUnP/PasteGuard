@@ -16,6 +16,8 @@
 4. Confirm the release zip unpacks to a folder with `manifest.json` at the top level.
 5. Confirm [INSTALL.md](./INSTALL.md) still matches the published zip.
 
+`v0.7.1` is published with `pasteguard-0.7.1.zip`.
+
 The public source is [github.com/EmilUnP/PasteGuard](https://github.com/EmilUnP/PasteGuard). The privacy policy is [PRIVACY.md](https://github.com/EmilUnP/PasteGuard/blob/main/PRIVACY.md).
 
 ## Still needed for a store install path
