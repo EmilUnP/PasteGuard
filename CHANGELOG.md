@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.1
+
+### Ship
+
+- Published the privacy policy at [PRIVACY.md](https://github.com/EmilUnP/PasteGuard/blob/main/PRIVACY.md).
+- Added install steps for a GitHub Release zip, so a build from source is no longer the only path.
+- Added a tag workflow that tests, builds, and attaches `pasteguard-<version>.zip` to the GitHub Release.
+
 ## 0.7.0
 
 Public source is at [github.com/EmilUnP/PasteGuard](https://github.com/EmilUnP/PasteGuard). Not yet published as a Chrome Web Store listing.

@@ -4,6 +4,8 @@
 
 # PasteGuard
 
+[![CI](https://github.com/EmilUnP/PasteGuard/actions/workflows/ci.yml/badge.svg)](https://github.com/EmilUnP/PasteGuard/actions/workflows/ci.yml)
+
 **Check before you paste.** PasteGuard is a free Chrome extension that checks text on your device when you paste or drop it into a supported field. If the text looks private, it warns you before the paste goes through.
 
 PasteGuard has no account and no backend. It does not promise complete protection. Pattern checks can miss secrets and can occasionally flag harmless text.
@@ -35,11 +37,15 @@ Cards, IBANs, and seed phrases use checksum checks. IP addresses, JWTs, and SSNs
 - Only settings are stored in `chrome.storage.local`.
 - The extension requests `storage` and `activeTab`.
 
-Read the [privacy policy draft](./PRIVACY.md).
+Read the [privacy policy](./PRIVACY.md). Public URL: [PRIVACY.md](https://github.com/EmilUnP/PasteGuard/blob/main/PRIVACY.md).
 
 ## Install and try
 
-Until a store listing exists, install the unpacked build from this repository:
+Until a store listing exists, install the unpacked build. Chrome still requires Developer mode for this path.
+
+If a [GitHub Release](https://github.com/EmilUnP/PasteGuard/releases) zip is published, download it, unzip it, and load the folder that contains `manifest.json`. Full steps are in [INSTALL.md](./docs/INSTALL.md).
+
+To build from source:
 
 Requirements: Node.js 20 or newer, npm, and a Chromium browser with Manifest V3.
 
@@ -78,6 +84,7 @@ Contact jane.doe@example.com or call (415) 555-0134
 - [Changelog](./CHANGELOG.md) — release notes
 - [Contributing](./CONTRIBUTING.md) — local setup, tests, and project conventions
 - [Security](./SECURITY.md) — how to report a privacy or security issue
+- [Install](./docs/INSTALL.md) — GitHub Release and source install steps
 - [Publishing](./docs/PUBLISHING.md) — steps for the public Git repository
 - [Release checklist](./docs/RELEASE.md) — what a public install still needs
 - [Privacy](./PRIVACY.md) — what is processed and stored
@@ -120,7 +127,7 @@ tests/           Automated tests
 - The extension cannot run on restricted browser pages such as `chrome://` pages.
 - Trusted websites are matched by hostname, including subdomains of a trusted host.
 - If analysis fails, PasteGuard allows the original paste and shows a short notice.
-- There is no Chrome Web Store listing yet. Install is unpacked from `dist/`.
+- There is no Chrome Web Store listing yet. Install is unpacked from a release zip or from `dist/`.
 
 ## Developer
 

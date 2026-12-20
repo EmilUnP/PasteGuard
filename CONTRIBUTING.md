@@ -4,7 +4,7 @@ Thank you for helping improve PasteGuard. Detection must stay local. Do not add 
 
 ## Development workflow
 
-1. Follow the [README](./README.md#install-and-try) to install and load the unpacked extension.
+1. Follow the [install notes](./docs/INSTALL.md) to load the unpacked extension.
 2. Update the tests for detector, validator, redaction, or paste-flow changes.
 3. Run `npm test`, `npm run typecheck`, `npm run lint`, and `npm run build`.
 4. Reload the unpacked extension and verify the paste flow on an HTTP or HTTPS page.

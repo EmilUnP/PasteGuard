@@ -8,12 +8,17 @@
 4. Load `dist/` unpacked and re-check paste, drop, cleaned insert, popup, and settings.
 5. Confirm pasted text is still never stored or sent off the device.
 
-## Public Git publish
+## GitHub Release
 
-Follow [PUBLISHING.md](./PUBLISHING.md). The public source is [github.com/EmilUnP/PasteGuard](https://github.com/EmilUnP/PasteGuard).
+1. Push the version commit to `main`.
+2. Tag the same commit as `v` plus the package version, for example `v0.7.1`.
+3. Push the tag. The [release workflow](../.github/workflows/release.yml) tests, builds, and attaches `pasteguard-<version>.zip`.
+4. Confirm the release zip unpacks to a folder with `manifest.json` at the top level.
+5. Confirm [INSTALL.md](./INSTALL.md) still matches the published zip.
 
-## Still needed for a public install path
+The public source is [github.com/EmilUnP/PasteGuard](https://github.com/EmilUnP/PasteGuard). The privacy policy is [PRIVACY.md](https://github.com/EmilUnP/PasteGuard/blob/main/PRIVACY.md).
 
-- A published privacy policy URL and contact
+## Still needed for a store install path
+
 - Chrome Web Store screenshots and listing
 - A store review of the current permissions and privacy practices

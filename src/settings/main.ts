@@ -237,6 +237,7 @@ function render(): void {
             "Text is checked on your device when you paste or drop it. PasteGuard does not send pasted text or store clipboard contents or detected values.",
             "Only extension settings are saved in Chrome’s local storage.",
             "Pattern checks can miss secrets or flag harmless text.",
+            "Privacy policy: https://github.com/EmilUnP/PasteGuard/blob/main/PRIVACY.md",
           ])
         : renderStatic("About PasteGuard", [
             `Version ${APP_VERSION}`,

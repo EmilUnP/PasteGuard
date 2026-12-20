@@ -42,7 +42,7 @@ PasteGuard does not request clipboard, history, or host permissions beyond the c
 - Does not use pasted content for advertising or credit decisions.
 - Settings stay in `chrome.storage.local`.
 
-Source: [github.com/EmilUnP/PasteGuard](https://github.com/EmilUnP/PasteGuard). Link the published privacy policy URL after it is public. Do not submit a placeholder URL.
+Source: [github.com/EmilUnP/PasteGuard](https://github.com/EmilUnP/PasteGuard). Privacy policy: [PRIVACY.md](https://github.com/EmilUnP/PasteGuard/blob/main/PRIVACY.md).
 
 ## Screenshots to capture
 

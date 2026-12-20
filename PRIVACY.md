@@ -1,10 +1,10 @@
-# PasteGuard Privacy Policy Draft
+# PasteGuard Privacy Policy
 
 Last updated: 20 December 2026
 
-PasteGuard is a browser extension that helps people notice potentially sensitive information before they paste it into a website.
+Public policy URL: [github.com/EmilUnP/PasteGuard/blob/main/PRIVACY.md](https://github.com/EmilUnP/PasteGuard/blob/main/PRIVACY.md)
 
-This draft is published with the public source repository at [github.com/EmilUnP/PasteGuard](https://github.com/EmilUnP/PasteGuard).
+PasteGuard is a browser extension that helps people notice potentially sensitive information before they paste it into a website.
 
 ## Summary
 
@@ -56,7 +56,7 @@ PasteGuard uses pattern-based detection. It can miss sensitive information and c
 
 ## Changes
 
-If this draft is updated, the revised version should be published with the extension and dated accordingly.
+If this policy is updated, the revised version will be published with the extension and dated accordingly.
 
 ## Contact
 
