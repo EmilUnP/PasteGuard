@@ -41,9 +41,9 @@ Read the [privacy policy](./PRIVACY.md). Public URL: [PRIVACY.md](https://github
 
 ## Install and try
 
-Until a store listing exists, install the unpacked build. Chrome still requires Developer mode for this path.
+Chrome can install PasteGuard without Developer mode only from the Chrome Web Store. That listing is not published yet. Until then, install the unpacked build. Chrome still requires Developer mode for this path.
 
-Download `pasteguard-0.7.1.zip` from the [GitHub Release](https://github.com/EmilUnP/PasteGuard/releases/tag/v0.7.1), unzip it, and load the folder that contains `manifest.json`. Full steps are in [INSTALL.md](./docs/INSTALL.md).
+Download `pasteguard-0.7.1.zip` from the [GitHub Release](https://github.com/EmilUnP/PasteGuard/releases/tag/v0.7.1), unzip it, and load the folder that contains `manifest.json`. Full steps are in [INSTALL.md](./docs/INSTALL.md). The store submission pack is in [STORE.md](./docs/STORE.md).
 
 To build from source:
 
@@ -88,7 +88,7 @@ Contact jane.doe@example.com or call (415) 555-0134
 - [Publishing](./docs/PUBLISHING.md) — steps for the public Git repository
 - [Release checklist](./docs/RELEASE.md) — what a public install still needs
 - [Privacy](./PRIVACY.md) — what is processed and stored
-- [Store listing draft](./docs/STORE.md) — Chrome Web Store copy and submission checklist
+- [Store listing](./docs/STORE.md) — Chrome Web Store copy, screenshots, and submission checklist
 - [Code of conduct](./CODE_OF_CONDUCT.md) — expected behavior in this project
 
 ## Local development
@@ -127,7 +127,7 @@ tests/           Automated tests
 - The extension cannot run on restricted browser pages such as `chrome://` pages.
 - Trusted websites are matched by hostname, including subdomains of a trusted host.
 - If analysis fails, PasteGuard allows the original paste and shows a short notice.
-- There is no Chrome Web Store listing yet. Install is unpacked from a release zip or from `dist/`.
+- There is no Chrome Web Store listing yet. Install is unpacked from a release zip or from `dist/`, and Chrome still requires Developer mode for that path.
 
 ## Developer
 

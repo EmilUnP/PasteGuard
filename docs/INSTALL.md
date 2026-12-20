@@ -1,6 +1,14 @@
 # Install PasteGuard
 
-PasteGuard is not on the Chrome Web Store yet. Chrome still requires Developer mode for an unpacked install.
+Chrome can install PasteGuard without Developer mode only from the Chrome Web Store. That listing is not published yet.
+
+Until the store listing is live, install the unpacked build. Chrome still requires Developer mode for a GitHub zip or a local `dist/` folder.
+
+## Why Developer mode is required
+
+Chrome treats a GitHub zip, an unzipped folder, and a local `dist/` build as unpacked extensions. Those installs need Developer mode. A published Chrome Web Store listing is the consumer install that uses **Add to Chrome** instead.
+
+The store submission pack is in [STORE.md](./STORE.md). Publishing it needs the Chrome Web Store developer account and a store review.
 
 ## Install from a GitHub Release
 

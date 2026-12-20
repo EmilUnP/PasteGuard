@@ -20,7 +20,13 @@
 
 The public source is [github.com/EmilUnP/PasteGuard](https://github.com/EmilUnP/PasteGuard). The privacy policy is [PRIVACY.md](https://github.com/EmilUnP/PasteGuard/blob/main/PRIVACY.md).
 
-## Still needed for a store install path
+## Store install path
 
-- Chrome Web Store screenshots and listing
+Store screenshots and listing copy are in [STORE.md](./STORE.md) and [`docs/store/`](./store/).
+
+Still needed:
+
+- A Chrome Web Store developer account and item upload
 - A store review of the current permissions and privacy practices
+
+Until that listing is published, install still needs Developer mode.

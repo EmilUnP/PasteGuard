@@ -1,4 +1,6 @@
-# Chrome Web Store listing draft
+# Chrome Web Store listing
+
+PasteGuard is not on the Chrome Web Store yet. A store listing is the install path that does not need Developer mode. This file is the submission pack for that listing.
 
 ## Name
 
@@ -33,7 +35,11 @@ Help people notice potentially sensitive information in text they are about to p
 - `storage`: save protection settings, enabled categories, and trusted website hostnames on the device.
 - `activeTab`: support the popup action for the current tab, including trusting the current website.
 
-PasteGuard does not request clipboard, history, or host permissions beyond the content scripts needed to inspect paste events on `http` and `https` pages.
+PasteGuard does not request clipboard, history, or tabs permissions.
+
+## Host permission justification
+
+Content scripts run on `http://*/*` and `https://*/*` so PasteGuard can see a paste or drop in a text field on the page the person is using. The scripts read only the text being pasted or dropped. They do not read the page in the background, and they do not send page content off the device.
 
 ## Privacy practices
 
@@ -41,17 +47,43 @@ PasteGuard does not request clipboard, history, or host permissions beyond the c
 - Does not sell user data.
 - Does not use pasted content for advertising or credit decisions.
 - Settings stay in `chrome.storage.local`.
+- Select **I do not collect any user data** if that checkbox is available.
+- Privacy policy URL: [https://github.com/EmilUnP/PasteGuard/blob/main/PRIVACY.md](https://github.com/EmilUnP/PasteGuard/blob/main/PRIVACY.md)
 
-Source: [github.com/EmilUnP/PasteGuard](https://github.com/EmilUnP/PasteGuard). Privacy policy: [PRIVACY.md](https://github.com/EmilUnP/PasteGuard/blob/main/PRIVACY.md).
+Source: [github.com/EmilUnP/PasteGuard](https://github.com/EmilUnP/PasteGuard).
 
-## Screenshots to capture
+## Graphic assets
 
-1. Warning dialog after pasting a fake email and phone number.
-2. Cleaned-text preview with placeholders.
-3. Popup with protection on.
-4. Settings page with category toggles and trusted websites.
+Upload these files from [`docs/store/`](./store/):
 
-Use fake sample values only.
+| Asset | File | Size |
+| --- | --- | --- |
+| Screenshot 1 | `01-warning.png` | 1280×800 |
+| Screenshot 2 | `02-cleaned.png` | 1280×800 |
+| Screenshot 3 | `03-popup.png` | 1280×800 |
+| Screenshot 4 | `04-settings.png` | 1280×800 |
+| Screenshot 5 | `05-trusted.png` | 1280×800 |
+| Small promo tile | `promo-small-440x280.png` | 440×280 |
+| Marquee promo tile | `promo-marquee-1400x560.png` | 1400×560 |
+
+The store icon comes from the extension zip: `icons/icon-128.png`.
+
+Screenshots use fake sample text only.
+
+## Package to upload
+
+Upload `pasteguard-0.7.1.zip` from the [v0.7.1 release](https://github.com/EmilUnP/PasteGuard/releases/tag/v0.7.1). The zip must contain `manifest.json` at the top level.
+
+## Submit
+
+1. Sign in to the [Chrome Web Store Developer Dashboard](https://chrome.google.com/webstore/devconsole) with the publisher Google account.
+2. Pay the one-time developer registration fee if the account is new.
+3. Create a new item and upload the release zip.
+4. Paste the listing copy, justifications, and privacy policy URL from this file.
+5. Upload the screenshots and promo tiles.
+6. Submit for review.
+
+A published listing is what lets people install PasteGuard with **Add to Chrome**, without Developer mode. Until that listing is live, GitHub zip and `dist/` installs still need Developer mode.
 
 ## Before submitting
 

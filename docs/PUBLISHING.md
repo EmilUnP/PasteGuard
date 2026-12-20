@@ -11,11 +11,11 @@ The public source repository is [github.com/EmilUnP/PasteGuard](https://github.c
 
 ## After the public repository exists
 
-1. Keep the real repository URL in the README, About page, privacy policy, security notes, and store listing draft.
+1. Keep the real repository URL in the README, About page, privacy policy, security notes, and store listing.
 2. Add a public contact for privacy and security reports if one is published.
 3. Enable private vulnerability reporting on the Git host if it is available.
-4. Keep the Chrome Web Store listing unpublished until screenshots, a privacy policy URL, and a store review are ready.
+4. Keep the Chrome Web Store listing unpublished until a developer account uploads the item and the store review is ready. Screenshots and listing copy are in [STORE.md](./STORE.md).
 
 ## What this publish does not do
 
-A public Git repository is not a Chrome Web Store listing. People can read the source, download a GitHub Release zip when one is published, and load the unpacked build. Store install comes later.
+A public Git repository is not a Chrome Web Store listing. People can read the source, download a GitHub Release zip when one is published, and load the unpacked build. That unpacked install still needs Developer mode. Store install comes later.
